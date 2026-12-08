@@ -1580,16 +1580,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.82.0":
-  version: 1.84.0
-  resolution: "lucide-react@npm:1.84.0"
+"lucide-react@npm:^1.87.0":
+  version: 1.87.0
+  resolution: "lucide-react@npm:1.87.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/b4564cefb281b5746e0e8a46e1f0c32e3d9b264bea8d7c4c590b0b6fef30f1cd4b6f5ba49b26caaeb0a5a09eed78a30ab41c626a1911504c861d9cbc8b76572f
+  checksum: 10c0/8f0e2e0e9cd210c1ce730dddc3384192f7f620ef7f7e98c2b1f07c489c30f41d6b607063bf6e851594d37eeaf40fd36974385ea4b153e2991a34822567d23deb
   languageName: node
   linkType: hard
 
@@ -1797,13 +1797,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-chartjs-2@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "react-chartjs-2@npm:5.3.1"
+"react-chartjs-2@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "react-chartjs-2@npm:6.0.0"
   peerDependencies:
     chart.js: ^4.1.1
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/40fac3fe23a163232d952bf5cd2a14d7baceadea326b57909d5e556ed2481b7cfb177582ac8f39b8dc51ac11f3d19a6127784746f35f5771181ab700110e7326
+  checksum: 10c0/b4e0faf8a221692ee7f1fc53c027258cfa0d64a8058ebf180d607247fcbe5bcdf7e70190fdade14fae3c204ebd677e7b15c2fb45804b910f461848efd5adc693
   languageName: node
   linkType: hard
 
@@ -2330,10 +2330,10 @@ __metadata:
     framer-motion: "npm:^14.14.0"
     husky: "npm:^9.1.7"
     jsdom: "npm:^31.0.1"
-    lucide-react: "npm:^1.82.0"
+    lucide-react: "npm:^1.87.0"
     postcss: "npm:^8.5.33"
     react: "npm:^19.3.1"
-    react-chartjs-2: "npm:^5.3.1"
+    react-chartjs-2: "npm:^6.0.0"
     react-dom: "npm:^19.3.1"
     tailwindcss: "npm:^4.3.5"
     typescript: "npm:@typescript/typescript6@^6.0.2"
