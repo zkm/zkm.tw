@@ -29,7 +29,7 @@ RUN yarn clean && yarn tsc -b tsconfig.app.json tsconfig.node.json && yarn vite 
 
 # ---------- Production (static) ----------
 # Pinned to nginx 1.31.9 (security fixes); digest avoids silent drift from :latest
-FROM cgr.dev/chainguard/nginx:latest@sha256:4d55e189f7a719394e102b83d5037f95461d13b90eddb46a7a9e16653d10b4dc AS prod
+FROM cgr.dev/chainguard/nginx:latest@sha256:462eb4d9a3fd4953fefb31059a3d843b1f86f303130e6f31d32752e79bd635cd AS prod
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 8080
