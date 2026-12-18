@@ -1286,13 +1286,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:^14.14.0":
-  version: 14.14.0
-  resolution: "framer-motion@npm:14.14.0"
+"framer-motion@npm:^15.0.3":
+  version: 15.0.3
+  resolution: "framer-motion@npm:15.0.3"
   dependencies:
-    motion-dom: "npm:14.14.0"
-    motion-utils: "npm:14.7.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.0.3"
+    motion-utils: "npm:15.0.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -1304,7 +1303,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/405c7ac033bcc308a2444f54526cfc100b2a4373db66ec6d0da5b97c799802490c72a4623d1929a52642470ce6b5c451a1f15806d8bb8c9498a2e5b3d88825e3
+  checksum: 10c0/3ed5ab67bb31d3a3542f422a6286263b6adc99950a57a425506c195d41a5f45fdca6b7bd64fb12404ab35efeac6dc5d78ab951f7fa614a8d1f3bcfc4c181a503
   languageName: node
   linkType: hard
 
@@ -1572,16 +1571,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.87.0":
-  version: 1.87.0
-  resolution: "lucide-react@npm:1.87.0"
+"lucide-react@npm:^1.92.0":
+  version: 1.92.0
+  resolution: "lucide-react@npm:1.92.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/8f0e2e0e9cd210c1ce730dddc3384192f7f620ef7f7e98c2b1f07c489c30f41d6b607063bf6e851594d37eeaf40fd36974385ea4b153e2991a34822567d23deb
+  checksum: 10c0/d1d3bf6c90c29d964ace558955af552592c99e1c194f7da554595b6d1c55da745d236d4312a3e1cc9f20629963777fc4650161da61ead175609e149caf6eac1f
   languageName: node
   linkType: hard
 
@@ -1621,19 +1620,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:14.14.0":
-  version: 14.14.0
-  resolution: "motion-dom@npm:14.14.0"
+"motion-dom@npm:15.0.3":
+  version: 15.0.3
+  resolution: "motion-dom@npm:15.0.3"
   dependencies:
-    motion-utils: "npm:14.7.0"
-  checksum: 10c0/8a320425f280d2b413bc4da3b161da30d192180e5b367c4379e17eccdb6070089c71ab794267f073ff4dbeea31b75dfdbfd45d44d9888865fc0b0d22d3ec13c5
+    motion-utils: "npm:15.0.0"
+  checksum: 10c0/3b7aa1a03e300f83f5369e17184d2947fb394db1b528e74ea215071fd23aaddc566bc42be70ed4fa72778305bd7d1327263353576916f5a2094e2f62477d25df
   languageName: node
   linkType: hard
 
-"motion-utils@npm:14.7.0":
-  version: 14.7.0
-  resolution: "motion-utils@npm:14.7.0"
-  checksum: 10c0/99f4fff3c164998a053ae698f171858735631d4da980d27de67817899a708b2d6ba7246a8fb007b1d883dfd90ee06cfaa1dcfb55abb00511c8e169eb0bd14769
+"motion-utils@npm:15.0.0":
+  version: 15.0.0
+  resolution: "motion-utils@npm:15.0.0"
+  checksum: 10c0/caa96496d2ccfbfbcc4dc177a1629c50068d566dfcffe4217c4e5eccdcd54430e39ebae1252c068d4d882d5c7e981291b082b81995f8f27cd798c79cfd0e1b17
   languageName: node
   linkType: hard
 
@@ -2301,10 +2300,10 @@ __metadata:
     "@vitest/coverage-v8": "npm:^5.1.0"
     "@vitest/ui": "npm:^5.1.0"
     chart.js: "npm:^4.6.3"
-    framer-motion: "npm:^14.14.0"
+    framer-motion: "npm:^15.0.3"
     husky: "npm:^9.1.7"
     jsdom: "npm:^31.2.0"
-    lucide-react: "npm:^1.87.0"
+    lucide-react: "npm:^1.92.0"
     postcss: "npm:^8.5.35"
     react: "npm:^19.3.1"
     react-chartjs-2: "npm:^6.0.1"
