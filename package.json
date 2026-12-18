@@ -42,11 +42,11 @@
         "ci": "yarn install --immutable && yarn verify && yarn build"
     },
     "dependencies": {
-        "chart.js": "^4.6.2",
+        "chart.js": "^4.6.3",
         "framer-motion": "^14.14.0",
         "lucide-react": "^1.87.0",
         "react": "^19.3.1",
-        "react-chartjs-2": "^6.0.0",
+        "react-chartjs-2": "^6.0.1",
         "react-dom": "^19.3.1"
     },
     "engines": {
@@ -54,7 +54,7 @@
     },
     "resolutions": {
         "jsdom/undici": "^7.30.1",
-        "node-gyp/undici": "^6.29.1",
+        "node-gyp/undici": "^8.12.2",
         "postcss": "^8.5.28",
         "js-tokens": "^9.0.1",
         "aria-query": "^5.3.2",
@@ -70,8 +70,8 @@
         "@testing-library/dom": "^10.4.2",
         "@testing-library/jest-dom": "^8.0.0",
         "@testing-library/react": "^16.3.3",
-        "@testing-library/user-event": "^14.6.14",
-        "@types/node": "^26.6.6",
+        "@testing-library/user-event": "^14.6.15",
+        "@types/node": "^26.6.12",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
         "@typescript/native": "npm:typescript@^7.0.2",
@@ -79,12 +79,12 @@
         "@vitest/coverage-v8": "^5.1.0",
         "@vitest/ui": "^5.1.0",
         "husky": "^9.1.7",
-        "jsdom": "^31.0.1",
-        "postcss": "^8.5.33",
+        "jsdom": "^31.2.0",
+        "postcss": "^8.5.35",
         "tailwindcss": "^4.3.5",
         "typescript": "npm:@typescript/typescript6@^6.0.2",
-        "vite": "^8.4.1",
-        "vitest": "^5.1.0"
+        "vite": "^8.4.4",
+        "vitest": "^5.1.2"
     },
     "browserslist": {
         "production": [
