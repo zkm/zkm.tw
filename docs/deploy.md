@@ -55,6 +55,26 @@ The repository is public, so:
   repository GitHub Actions can't be exempted from a push rule. To delete one on purpose, disable
   the ruleset under Settings → Rules → Rulesets, delete the branch, and turn it back on.
 
+## Response headers
+
+The security headers on zkm.tw are added by Cloudflare, not by the app. App Platform's static
+site sends none of them, and `nginx.conf` only applies to the local `yarn docker:prod` container,
+so editing it changes nothing in production.
+
+They come from one custom response-header rule in the zkm.tw zone (Rules → Transform Rules):
+`Content-Security-Policy`, `Strict-Transport-Security`, `X-Frame-Options: DENY`,
+`Referrer-Policy: strict-origin-when-cross-origin`, `X-Content-Type-Options: nosniff`,
+`Permissions-Policy`, `Cross-Origin-Opener-Policy` and `Cross-Origin-Resource-Policy`. To change
+a header, edit that rule. If you change the CSP there, update `nginx.conf` too so the local
+container stays close to production.
+
+Keep Cloudflare's **Add security headers** managed transform (Rules → Settings) **off**. It adds
+its own `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: same-origin`, `X-Content-Type-Options`,
+`X-XSS-Protection` and `Expect-CT` alongside the rule's, so the site sent conflicting duplicates
+until it was turned off on 2026-12-18.
+
+To check what is live: `curl -sI https://zkm.tw/`. Each header should appear once.
+
 ## One-time setup
 
 Commands are fish. The app is `jellyfish-app`, id `3a8de4fa-4b95-40c5-ae94-db82a40331cd`.
