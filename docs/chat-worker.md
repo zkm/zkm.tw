@@ -3,6 +3,12 @@
 Single-file Worker, ~260 lines. This documents its exact behavior so you don't have to
 re-read the whole file to reason about the chat widget.
 
+## Deployment status
+
+Not publicly reachable. `wrangler.toml` has no routes (the `zkm.tw/api/chat` route was removed
+when the widget was) and sets `workers_dev = false` and `preview_urls = false`. To turn chat
+back on, restore the commented-out route in `wrangler.toml` and run `yarn wrangler deploy`.
+
 ## Request/response contract
 
 - `POST /api/chat` only; any other method → `405`.
