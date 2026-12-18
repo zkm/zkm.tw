@@ -2,9 +2,18 @@ name = "zkm-chat"
 main = "src/index.ts"
 compatibility_date = "2025-01-01"
 
-routes = [
-    { pattern = "zkm.tw/api/chat", zone_name = "zkm.tw" }
-]
+# No routes: the chat widget was removed and nothing on the site calls /api/chat.
+# To turn chat back on, restore:
+#   routes = [
+#       { pattern = "zkm.tw/api/chat", zone_name = "zkm.tw" }
+#   ]
+# Removing routes here does not unroute a deployed Worker: wrangler only publishes
+# routes when there is at least one, so delete the live route in the Cloudflare dashboard.
+#
+# Keep these false. With no routes, wrangler otherwise defaults workers_dev to true
+# and would serve the Worker publicly at zkm-chat.<subdomain>.workers.dev.
+workers_dev = false
+preview_urls = false
 
 [[kv_namespaces]]
 binding = "CHAT_KV"
