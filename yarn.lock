@@ -1145,12 +1145,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chart.js@npm:^4.6.3":
-  version: 4.6.3
-  resolution: "chart.js@npm:4.6.3"
+"chart.js@npm:^4.6.4":
+  version: 4.6.4
+  resolution: "chart.js@npm:4.6.4"
   dependencies:
     "@kurkle/color": "npm:^0.6.6"
-  checksum: 10c0/b2e533a447c8b52a524da6b04277834297115f621314dee5552f73227e397218723de84bfca721fbb7cf7e7b9f4925b52be0314fe4dd5934ebd4adbad94c0b0f
+  checksum: 10c0/06fce7275c0aed9181a4877b99b5beea8095b572e33ab0fcf494843924bf2f2b60b33ab217267648ff216f551de337e1b204dead9fabb0bff1d34684b8a8d83d
   languageName: node
   linkType: hard
 
@@ -1571,16 +1571,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.92.0":
-  version: 1.92.0
-  resolution: "lucide-react@npm:1.92.0"
+"lucide-react@npm:^1.96.0":
+  version: 1.96.0
+  resolution: "lucide-react@npm:1.96.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/d1d3bf6c90c29d964ace558955af552592c99e1c194f7da554595b6d1c55da745d236d4312a3e1cc9f20629963777fc4650161da61ead175609e149caf6eac1f
+  checksum: 10c0/91c6a502faab2f5c74516feab32cbc6caecb6bafb2b9a53d0366dfb0b8ed02170d9c237c8270f136eaf7ccfe56754c6354c115b7ede9a22e6b0e76d0ebb30374
   languageName: node
   linkType: hard
 
@@ -1772,13 +1772,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-chartjs-2@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "react-chartjs-2@npm:6.0.1"
+"react-chartjs-2@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "react-chartjs-2@npm:6.0.2"
   peerDependencies:
     chart.js: ^4.1.1
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/72d779148bf8163cc228d7d5d1ae39984db585fc12eef93f883d4b9d8e7f978254a49fb04dc9494731088a168524b8edb5696dddce74ed8e1210b4576ed3cc8f
+  checksum: 10c0/e6ae5b1aa3029942e755ddde252a38c042ce7895d3573878e2c92695e3a5022d58c5f91b3a4bdb2bbc90de67b5c9d418f37c505967b8bb287341c9030b98ce3d
   languageName: node
   linkType: hard
 
@@ -2292,14 +2292,14 @@ __metadata:
     "@vitejs/plugin-react": "npm:^6.3.1"
     "@vitest/coverage-v8": "npm:^5.1.0"
     "@vitest/ui": "npm:^5.1.0"
-    chart.js: "npm:^4.6.3"
+    chart.js: "npm:^4.6.4"
     framer-motion: "npm:^15.0.3"
     husky: "npm:^9.1.7"
     jsdom: "npm:^31.2.0"
-    lucide-react: "npm:^1.92.0"
+    lucide-react: "npm:^1.96.0"
     postcss: "npm:^8.5.35"
     react: "npm:^19.3.1"
-    react-chartjs-2: "npm:^6.0.1"
+    react-chartjs-2: "npm:^6.0.2"
     react-dom: "npm:^19.3.1"
     tailwindcss: "npm:^4.3.5"
     typescript: "npm:@typescript/typescript6@^6.0.2"
